@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Love ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+    <h1 id="introText"></h1>
+</div>
+
+<!-- PREMIUM LOGIN -->
+<div id="loginPage" class="login-wrapper" style="display:none;">
+    <div class="login-box">
+        <h2>Welcome 💖</h2>
+        <p>Private Access Only 🔐</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="checkLogin()">Enter ❤️</button>
+
+        <p id="errorMsg"></p>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div id="mainSite" style="display:none;">
+    <h1 id="title"></h1>
+    <p id="counter"></p>
+
+    <!-- 📸 Reel Slider -->
+    <div class="slider" id="slider">
+        <div class="slides" id="slides">
+            <img src="img1.jpg">
+            <img src="img2.jpg">
+            <img src="img3.jpg">
+        </div>
+    </div>
+
+    <p id="letter"></p>
+
+    <button onclick="loveMeter()">How much I love you?🥰 </button>
+    <p id="loveResult"></p>
+
+    <button onclick="playVoice()">🎤 Voice</button>
+    <button onclick="secretMessage()">💌 Open Secret</button>
+</div>
+<!-- 💌 ULTRA POPUP -->
+<div id="popup" class="popup">
+    <div class="popup-box">
+
+        <img src="img1.jpg" class="popup-img">
+
+        <p id="popupText"></p>
+
+        <button onclick="closePopup()">Close ❤️</button>
+
+    </div>
+</div>
+<audio id="music" src="music.mp3" loop></audio>
+<audio id="voice" src="voice.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+<div id="toast" class="toast"></div>
+</html>
